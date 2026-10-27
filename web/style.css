@@ -7193,7 +7193,16 @@ dl.kv dd { font-size: 14px; line-height: 1.5; }
 }
 
 .tree-row .tree-summary {
-  -webkit-line-clamp: 1;
+  -webkit-line-clamp: 2;
+}
+
+#providers .tree-row {
+  border-left-color: var(--provider-accent, transparent);
+}
+
+#providers .tree-row.is-active {
+  border-left-color: var(--provider-accent, var(--accent));
+  background: color-mix(in srgb, var(--provider-accent, var(--accent)) 12%, var(--sidebar-bg));
 }
 
 .key-state-chip[data-state="missing"] {
@@ -7269,5 +7278,17 @@ dl.kv dd { font-size: 14px; line-height: 1.5; }
 @media (max-width: 900px) {
   .workbench.sidebar-hidden {
     grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  dl.kv > div,
+  .code-line {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2px 0;
+  }
+
+  .code-copy {
+    justify-self: end;
   }
 }
