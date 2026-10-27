@@ -1324,7 +1324,7 @@ function renderDiscoverWelcome() {
 }
 
 function renderHelpWelcome() {
-  const doc = el("article", "welcome help-home");
+  const doc = el("article", "welcome catalog-home help-home");
   doc.append(catalogIntro(
     "HƯỚNG DẪN",
     "Thiết lập provider an toàn",

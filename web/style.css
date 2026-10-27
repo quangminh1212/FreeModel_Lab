@@ -189,6 +189,9 @@ a:hover { text-decoration: underline; }
   letter-spacing: 0.1px;
   color: var(--fg);
   white-space: nowrap;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 .is-hidden,
 [hidden] { display: none !important; }
@@ -284,8 +287,8 @@ a:hover { text-decoration: underline; }
   background: var(--input-bg-focus);
 }
 .style-picker select:focus-visible {
-  outline: 1px solid var(--focus, #007fd4);
-  outline-offset: -1px;
+  outline: 2px solid var(--focus, #087b67);
+  outline-offset: -2px;
 }
 @media (max-width: 900px) {
   .style-picker-label {
@@ -1096,7 +1099,7 @@ details.disclosure .entry-form { margin-top: 10px; }
 .status-item[data-kind="warning"] { color: var(--warn); }
 .status-item[data-kind="error"] { color: var(--error); }
 #status-message { min-width: 0; }
-#status-message-text { overflow: hidden; text-overflow: ellipsis; }
+#status-message-text { overflow: hidden; text-overflow: ellipsis; min-width: 0; }
 /* ------------------------------------------------------------------ */
 /* Responsive                                                          */
 /* ------------------------------------------------------------------ */
@@ -1211,7 +1214,7 @@ details.disclosure .entry-form { margin-top: 10px; }
   .view-nav { grid-area: nav; justify-self: start; gap: 1px; padding: 1px; }
   .view-tab { height: 26px; padding-inline: 5px; font-size: 12px; }
   .style-picker { grid-area: style; justify-self: end; }
-  .style-picker select { max-width: 76px; padding-inline: 4px; font-size: 12px; }
+  .style-picker select { max-width: 104px; padding-inline: 4px; font-size: 12px; }
   .titlebar .icon-button { width: 24px; }
   .titlebar .icon-button .ico { width: 15px; height: 15px; }
   .activitybar { display: none; }
