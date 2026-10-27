@@ -7427,3 +7427,27 @@ dl.kv dd { font-size: 14px; line-height: 1.5; }
     -webkit-line-clamp: 2;
   }
 }
+
+/* XLab wordmark is near-black on a transparent canvas, so the titlebar keeps a white plate. */
+.app-logo {
+  display: block;
+  box-sizing: border-box;
+  flex: none;
+  height: 24px;
+  width: auto;
+  max-width: 88px;
+  object-fit: contain;
+  object-position: left center;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 5px;
+  padding: 1px 4px;
+}
+
+@media (min-width: 641px) {
+  .app-logo { height: 32px; max-width: 120px; padding: 3px 6px; border-radius: 7px; }
+}
+
+@media (min-width: 901px) {
+  .app-logo { height: 40px; max-width: 148px; padding: 4px 8px; border-radius: 8px; }
+}
