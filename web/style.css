@@ -1,31 +1,31 @@
-/* FreeModel Lab - quiet charcoal surfaces with a fresh chartreuse accent. */
+/* FreeModel Lab — night press: ink surfaces and one chartreuse signal. */
 :root {
   color-scheme: dark;
-  --titlebar-bg: #0f1214;
-  --activity-bg: #111517;
-  --sidebar-bg: #151a1c;
-  --editor-bg: #111517;
-  --tabbar-bg: #13181a;
-  --tab-active-bg: #111517;
-  --tab-inactive-bg: #13181a;
-  --statusbar-bg: #151a1c;
-  --input-bg: #101517;
-  --input-bg-focus: #171e20;
-  --input-border: #5b696c;
-  --badge-bg: #283437;
-  --hover-bg: #20292a;
-  --hover-bg-soft: #1a2224;
-  --selected-bg: #23372a;
-  --border: #273235;
-  --border-strong: #5b696c;
-  --fg: #c7d1cd;
-  --fg-strong: #f3f6f2;
-  --fg-muted: #96a39d;
-  --fg-faint: #a0aaa5;
-  --accent: #c0ed83;
-  --link: #a8cdf5;
-  --focus-border: #a8db70;
-  --focus: #c0ed83;
+  --titlebar-bg: #0e1210;
+  --activity-bg: #0e1210;
+  --sidebar-bg: #141a17;
+  --editor-bg: #101614;
+  --tabbar-bg: #141a17;
+  --tab-active-bg: #101614;
+  --tab-inactive-bg: #141a17;
+  --statusbar-bg: #0e1210;
+  --input-bg: #0c1210;
+  --input-bg-focus: #18211d;
+  --input-border: #5d6e66;
+  --badge-bg: #24302a;
+  --hover-bg: #1e2a24;
+  --hover-bg-soft: #19231f;
+  --selected-bg: #24382c;
+  --border: #2a3832;
+  --border-strong: #6a7d74;
+  --fg: #d7e2db;
+  --fg-strong: #f6f8f4;
+  --fg-muted: #a3b5ab;
+  --fg-faint: #9aaba2;
+  --accent: #d2f06a;
+  --link: #b7d7ff;
+  --focus-border: #d2f06a;
+  --focus: #d2f06a;
   --ok: #70d6a2;
   --ok-soft: #1b3429;
   --warn: #f1c36b;
@@ -42,39 +42,39 @@
   --radius-md: 10px;
   --radius-pill: 999px;
   --radius-full: 50%;
-  --app-mark-bg: #c0ed83;
-  --accent-fg: #1d2b18;
-  --font-ui: "Segoe UI Variable Text", "Segoe UI", system-ui, -apple-system, "Inter", sans-serif;
+  --app-mark-bg: #d2f06a;
+  --accent-fg: #17240f;
+  --font-ui: "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif;
   --font-mono: "Cascadia Code", "Cascadia Mono", Consolas, "SF Mono", "Menlo", "Courier New", monospace;
   font-size: 13px;
 }
 :root[data-theme="light"] {
   color-scheme: light;
-  --titlebar-bg: #f0f2eb;
-  --activity-bg: #f0f2eb;
-  --sidebar-bg: #f6f7f2;
-  --editor-bg: #fffefa;
-  --tabbar-bg: #f1f3ed;
-  --tab-active-bg: #fffefa;
-  --tab-inactive-bg: #f1f3ed;
-  --statusbar-bg: #edf0e8;
+  --titlebar-bg: #f3f1ea;
+  --activity-bg: #f3f1ea;
+  --sidebar-bg: #f7f6f1;
+  --editor-bg: #fbfaf6;
+  --tabbar-bg: #f3f1ea;
+  --tab-active-bg: #fbfaf6;
+  --tab-inactive-bg: #f3f1ea;
+  --statusbar-bg: #efece4;
   --input-bg: #ffffff;
   --input-bg-focus: #ffffff;
   --input-border: #7c8a80;
-  --badge-bg: #e2e8df;
-  --hover-bg: #e8eee5;
-  --hover-bg-soft: #f0f4ed;
-  --selected-bg: #e8f2e2;
-  --border: #dce3d8;
-  --border-strong: #7c8a80;
-  --fg: #37443c;
-  --fg-strong: #1b261f;
-  --fg-muted: #58675d;
-  --fg-faint: #556358;
-  --accent: #426b47;
-  --link: #3d6596;
-  --focus-border: #426b47;
-  --focus: #426b47;
+  --badge-bg: #e7e4da;
+  --hover-bg: #e9e6dc;
+  --hover-bg-soft: #f3f1ea;
+  --selected-bg: #e5f0e4;
+  --border: #e0dcd0;
+  --border-strong: #6d7c72;
+  --fg: #24312a;
+  --fg-strong: #14211b;
+  --fg-muted: #3e5148;
+  --fg-faint: #3e5148;
+  --accent: #1c6b45;
+  --link: #1d4e89;
+  --focus-border: #1c6b45;
+  --focus: #145b40;
   --ok: #267249;
   --ok-soft: #e0f1e5;
   --warn: #88600d;
@@ -7294,4 +7294,103 @@ dl.kv dd { font-size: 14px; line-height: 1.5; }
   .code-copy {
     justify-self: end;
   }
+}
+
+/* Night press chrome. Tokens stay theme-driven; this only lifts hierarchy. */
+.app-title {
+  color: var(--fg-strong);
+  font-family: "Segoe UI Variable Display", Bahnschrift, var(--font-ui);
+  font-size: 14px;
+  font-weight: 650;
+  letter-spacing: -0.03em;
+}
+
+.app-mark {
+  width: 24px;
+  height: 24px;
+  border-radius: 8px;
+  font-family: Bahnschrift, "Segoe UI Variable Display", var(--font-ui);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  box-shadow: inset 0 1px 0 color-mix(in srgb, white 28%, transparent);
+}
+
+.titlebar {
+  border-bottom-color: color-mix(in srgb, var(--accent) 22%, var(--border));
+}
+
+.view-nav {
+  border-radius: 12px;
+  background: color-mix(in srgb, var(--input-bg) 88%, var(--accent));
+}
+
+.view-tab[aria-pressed="true"] {
+  color: var(--fg-strong);
+  background: color-mix(in srgb, var(--accent) 18%, var(--titlebar-bg));
+  box-shadow: inset 0 -2px 0 var(--accent);
+}
+
+.editor {
+  background:
+    linear-gradient(180deg, color-mix(in srgb, var(--accent) 8%, var(--editor-bg)), var(--editor-bg) 220px);
+}
+
+.sidebar-search {
+  border-radius: 12px;
+  box-shadow: inset 0 1px 0 color-mix(in srgb, white 8%, transparent);
+}
+
+.tree-heading {
+  letter-spacing: 0.02em;
+  font-size: 12px;
+  color: var(--fg-muted);
+}
+
+.tab.is-active {
+  border-color: transparent;
+  background: color-mix(in srgb, var(--accent) 14%, var(--editor-bg));
+  box-shadow: inset 0 -2px 0 var(--accent);
+}
+
+.welcome-mark {
+  background: var(--accent);
+  color: var(--accent-fg);
+  border-radius: 14px;
+}
+
+.welcome h1,
+.doc-title h1,
+.doc-title h2 {
+  font-family: "Segoe UI Variable Display", Bahnschrift, var(--font-ui);
+  letter-spacing: -0.04em;
+}
+
+.statusbar {
+  border-top: 1px solid color-mix(in srgb, var(--accent) 32%, var(--border));
+}
+
+@media (min-width: 901px) {
+  .workbench { grid-template-rows: 52px minmax(0, 1fr) 32px; }
+  .titlebar { padding-inline: 16px 14px; }
+  .view-tab { height: 34px; padding-inline: 14px; }
+  .welcome h1 { font-size: clamp(34px, 4vw, 46px); }
+  .statusbar { min-height: 32px; }
+}
+
+@media (min-width: 641px) and (max-width: 900px) {
+  .workbench { grid-template-rows: 48px minmax(0, 1fr) 32px; }
+  .editor { inset: 48px 0 32px; }
+}
+
+@media (max-width: 640px) {
+  .view-nav {
+    background: transparent;
+    border: 0;
+    box-shadow: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .icon-button.is-busy .ico { animation: none; }
 }
